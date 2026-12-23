@@ -2,6 +2,8 @@
 
 **Author:** Sidharth Mishra
 
+**Video Link** https://drive.google.com/file/d/183DkArPB6b5bqz5O0cbbfOjSFGOg_cMA/view?usp=sharing
+
 Upload a chapter PDF and ask questions about it. Each reply is a short explanation built **only from the chapter**, with page citations and **at most one** matching diagram shown inline. Questions outside the chapter are refused.
 
 Everything runs locally and for free: Python, FastAPI, PyMuPDF, NumPy, and [Ollama](https://ollama.com) (`llama3.2:3b` for answers, `nomic-embed-text` for embeddings). No API keys are needed.
