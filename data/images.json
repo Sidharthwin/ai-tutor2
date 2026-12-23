@@ -1,0 +1,44 @@
+[
+  {
+    "id": "img_001",
+    "filename": "SchoolBellVibration.png",
+    "title": "School Bell Vibration",
+    "keywords": ["school bell", "bell", "hammer", "struck", "vibrates", "vibration", "sound waves spread"],
+    "description": "A brass school bell hanging from a stand is struck by a hammer. The metal of the bell vibrates and sends sound waves spreading outwards in circles through the air."
+  },
+  {
+    "id": "img_002",
+    "filename": "VibrationOfRubberBand.jpg",
+    "title": "Stretched Rubber Band Vibration",
+    "keywords": ["rubber band", "stretched rubber band", "pluck", "plucking", "back and forth", "to and fro motion"],
+    "description": "A hand plucks a stretched rubber band. The band moves rapidly back and forth (to and fro) about its rest position; this vibration produces sound."
+  },
+  {
+    "id": "img_003",
+    "filename": "VocalCordsDiagram.png",
+    "title": "Vocal Cords",
+    "keywords": ["vocal cords", "voice", "human voice", "larynx", "speak", "air from lungs", "throat"],
+    "description": "Air from the lungs passes up between the two vocal cords in the throat, making them vibrate. This vibration of the vocal cords produces the human voice."
+  },
+  {
+    "id": "img_004",
+    "filename": "MusicalInstrumentsVibrationChart.png",
+    "title": "Musical Instruments: What Vibrates",
+    "keywords": ["musical instruments", "sitar", "flute", "drum", "strings", "membrane", "air column"],
+    "description": "Chart of three musical instruments and the part that vibrates to make sound: the strings of a sitar, the air column inside a flute, and the stretched membrane of a drum."
+  },
+  {
+    "id": "img_005",
+    "filename": "CompressionAndRefraction.png",
+    "title": "Compression and Rarefaction",
+    "keywords": ["compression", "rarefaction", "tuning fork", "longitudinal wave", "high pressure", "low pressure", "density", "propagation"],
+    "description": "A vibrating tuning fork creates alternating compressions (regions of high pressure and density) and rarefactions (regions of low pressure) in the air, which travel away as a longitudinal sound wave."
+  },
+  {
+    "id": "img_006",
+    "filename": "ReflectionOfSound.png",
+    "title": "Reflection of Sound",
+    "keywords": ["reflection of sound", "reflected", "angle of incidence", "angle of reflection", "laws of reflection", "normal", "tubes", "echo"],
+    "description": "Activity showing reflection of sound: a clock's ticking travels through one tube, reflects off a hard wooden board, and is heard through a second tube. The angle of incidence equals the angle of reflection about the normal."
+  }
+]
